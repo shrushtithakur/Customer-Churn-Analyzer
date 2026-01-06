@@ -48,7 +48,7 @@ and evaluating predictive model performance to support data-driven business deci
   ```bash
   streamlit run churn_app.py
 
-  ## 🎯 Key Skills Demonstrated
+## 🎯 Key Skills Demonstrated
 - Data Cleaning & Preparation  
 - Exploratory Data Analysis (EDA)  
 - Customer Churn Analysis  
@@ -69,5 +69,7 @@ to analyze customer churn patterns, build predictive models, and communicate ins
 **Shrushti Thakur**  
 Master’s in Data Science  
 Aspiring Data Analyst
+
+
 
 

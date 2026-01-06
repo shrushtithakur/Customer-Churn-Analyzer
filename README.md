@@ -47,3 +47,27 @@ and evaluating predictive model performance to support data-driven business deci
 - Run the application:
   ```bash
   streamlit run churn_app.py
+
+  ## 🎯 Key Skills Demonstrated
+- Data Cleaning & Preparation  
+- Exploratory Data Analysis (EDA)  
+- Customer Churn Analysis  
+- Machine Learning Classification  
+- Model Evaluation & Interpretation  
+- Feature Importance Analysis  
+- Interactive Web Application Development (Streamlit)  
+
+---
+
+## 📌 Purpose
+This project is part of my data analytics and data science portfolio and demonstrates my ability
+to analyze customer churn patterns, build predictive models, and communicate insights through an interactive application.
+
+---
+
+## 👤 Author
+**Shrushti Thakur**  
+Master’s in Data Science  
+Aspiring Data Analyst
+
+

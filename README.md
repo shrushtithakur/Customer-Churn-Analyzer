@@ -67,7 +67,7 @@ to analyze customer churn patterns, build predictive models, and communicate ins
 
 ## 👤 Author
 **Shrushti Thakur**  
-Master’s in Data Science  
+Bachelor in Data Science  
 Aspiring Data Analyst
 
 
